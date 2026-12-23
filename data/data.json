@@ -1,0 +1,26 @@
+[
+  {
+    "id": 101,
+    "name": "Mechanical Keyboard",
+    "category": "peripherals",
+    "price": 89.99,
+    "inStock": true,
+    "tags": ["wired", "tactile", "desk"]
+  },
+  {
+    "id": 102,
+    "name": "Wireless Mouse",
+    "category": "peripherals",
+    "price": 49.5,
+    "inStock": true,
+    "tags": ["ergonomic", "lightweight"]
+  },
+  {
+    "id": 103,
+    "name": "USB-C Hub",
+    "category": "accessories",
+    "price": 34.0,
+    "inStock": false,
+    "tags": ["adapter", "portable"]
+  }
+]
